@@ -1,0 +1,13 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+textarea {
+    width: 100%;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+}

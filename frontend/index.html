@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fraud Detection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h2>Fraud Detection Demo</h2>
+
+    <h3>Single Prediction</h3>
+    <textarea id="input" rows="8"></textarea><br>
+    <button onclick="loadSample()">Load Sample</button>
+    <button onclick="predict()">Predict</button>
+
+    <h3>Batch Prediction (CSV Upload)</h3>
+    <input type="file" id="csvFile" />
+    <button onclick="uploadCSV()">Upload & Predict</button>
+
+    <h3>Output</h3>
+    <pre id="output"></pre>
+    <script src="app.js"></script>
+</body>
+
+</html>
